@@ -1,8 +1,8 @@
 class Aiw < Formula
   desc "Local full-text search and recap across your AI assistants"
   homepage "https://github.com/navjeetc/aiw"
-  url "https://github.com/navjeetc/aiw/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "9809cfd8129ad64489678166898bbddeda3c86ef6bde9d8311f46c661025a891"
+  url "https://github.com/navjeetc/aiw/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "7e7a29cd6675d2e82176d1e0497c024e10d1373c0acdef6197f3aca961e4d453"
   license "MIT"
 
   # sqlite3's build reads its bundled SQLite's flags through pkg-config. macOS runners happen to have it;
